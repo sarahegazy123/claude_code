@@ -1,0 +1,10 @@
+# AgenTeX — never commit these: they hold live credentials
+.env
+test/.auth/
+.playwright-cli/
+# and this one is only a cache — ui-check re-fetches these design baselines
+test/.ui-baselines/
+# and this one is only a cache too — tracker field metadata, safe to delete, rebuilt on demand
+.agentex/cache/
+# and this one is agent scratch - intermediate files of test design and estimation runs, safe to delete
+.agentex/scratch/
